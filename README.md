@@ -1,6 +1,6 @@
 <!-- Imagen Proyecto -->
 
-<div align="center"><img align="center" width="400" height="400" alt="Logo Ticketazo" src="https://github.com/user-attachments/assets/229851dc-fe76-4255-bf18-ba2c5f2a7e90" /></div>
+<div align="center"><img align="center" width="300" height="160" alt="Logo Ticketazo" src="https://github.com/user-attachments/assets/229851dc-fe76-4255-bf18-ba2c5f2a7e90" /></div>
 
 
 <!-- Descripción -->
